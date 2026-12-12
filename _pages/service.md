@@ -23,6 +23,7 @@ author_profile: true
 - The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS), 2025, Position Track
 
 # Program Committee
+- The 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027
 - The 36th International Joint Conference on Artificial Intelligence (IJCAI), 2027
 - The International Association for Safe and Ethical AI Conference (IASEAI), 2027
 - The ACM Web Conference (WWW), 2027

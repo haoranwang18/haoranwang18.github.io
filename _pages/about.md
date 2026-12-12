@@ -57,6 +57,7 @@ My research focuses on building **trustworthy foundation models**, with an empha
 
 <div class="news-scroll" role="region" aria-label="News" tabindex="0" markdown="1">
 
+- [2026/12] Invited as PC for KDD 2027.
 - [2026/11] Honored to receive the 🏆 **2026 IEEE BigData Rising Star** designation!
 - [2026/11] Invited as PC for IJCAI 2027.
 - [2026/10] Invited as PC for ICLR 2027.
